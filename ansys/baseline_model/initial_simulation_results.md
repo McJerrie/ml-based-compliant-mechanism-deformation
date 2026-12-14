@@ -75,6 +75,6 @@ The lateral reaction components are negligible.
 - Lateral reaction components: Negligible.
 - Initial structural solution: Successfully completed.
 
-
 Initial simulation completed.
-Results pending numerical verification.
+Initial numerical verification completed.
+Mesh independence study pending.
