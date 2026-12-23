@@ -124,8 +124,59 @@ compared with the original simulation.
 The controlled medium mesh is established as the
 reference configuration for the mesh independence study.
 
-### 6.6 Status
 
-Controlled medium mesh completed.
-Coarse and fine mesh configurations pending.
+## 7. Coarse Mesh Simulation Results
+
+### 7.1 Mesh Configuration
+
+- Global element size: 1.00 mm
+- Local element size: 0.50 mm
+- Adaptive sizing: Disabled
+- Local sizing scope: Four notch-region edges
+
+### 7.2 Mesh Statistics
+
+| Parameter | Value |
+|---|---:|
+| Number of nodes | 25200 |
+| Number of elements | 5290 |
+
+### 7.3 Structural Results
+
+| Result | Minimum | Maximum |
+|---|---:|---:|
+| Total deformation (mm) | 0 | 0.049887 |
+| Equivalent stress (MPa) | 0.0082641 | 30.339 |
+| Y-direction deformation (mm) | -0.047563 | 0.0000016887 |
+
+### 7.4 Reaction Force
+
+| Direction | Reaction Force (N) |
+|---|---:|
+| X | 6.9103e-8 |
+| Y | 10 |
+| Z | 1.2092e-8 |
+| Total | 10 |
+
+### 7.5 Preliminary Comparison
+
+The coarse mesh was compared with the controlled
+medium mesh.
+
+| Parameter | Percentage Difference |
+|---|---:|
+| Maximum deformation | 0.0140% |
+| Maximum von Mises stress | 0.850% |
+
+Both differences are below the preliminary
+5% convergence target.
+
+Further investigation using a fine mesh is required.
+
+### 7.6 Status
+
+Coarse mesh simulation completed.
+Medium mesh simulation completed.
+Fine mesh simulation pending.
+
 
