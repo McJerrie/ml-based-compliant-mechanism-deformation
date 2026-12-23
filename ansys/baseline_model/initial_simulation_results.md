@@ -77,4 +77,55 @@ The lateral reaction components are negligible.
 
 Initial simulation completed.
 Initial numerical verification completed.
-Mesh independence study pending.
+
+
+## 6. Controlled Medium Mesh Results
+
+### 6.1 Mesh Configuration
+
+- Global element size: 0.50 mm
+- Local element size: 0.25 mm
+- Adaptive sizing: Disabled
+- Local sizing scope: Four notch-region edges
+
+### 6.2 Mesh Statistics
+
+| Parameter | Value |
+|---|---:|
+| Number of nodes | 169407 |
+| Number of elements | 38600 |
+
+### 6.3 Structural Results
+
+| Result | Minimum | Maximum |
+|---|---:|---:|
+| Total deformation (mm) | 0 | 0.049894 |
+| Equivalent stress (MPa) | 0.0025128 | 30.599 |
+| Y-direction deformation (mm) | -0.047568 | 0.00000182 |
+
+### 6.4 Reaction Force
+
+| Direction | Reaction Force (N) |
+|---|---:|
+| X | -3.9343e-7 |
+| Y | 10 |
+| Z | -6.3855e-9 |
+| Total | 10 |
+
+### 6.5 Preliminary Assessment
+
+The vertical reaction force balances the applied
+10 N downward load.
+
+Disabling adaptive sizing produced only small
+differences in maximum deformation and stress
+compared with the original simulation.
+
+The controlled medium mesh is established as the
+reference configuration for the mesh independence study.
+
+### 6.6 Status
+
+Controlled medium mesh completed.
+Coarse and fine mesh configurations pending.
+
