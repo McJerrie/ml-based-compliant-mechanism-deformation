@@ -260,13 +260,13 @@ $$\Delta = \left( \frac{|Q_{\text{medium}} - Q_{\text{coarse}}|}{Q_{\text{medium
 
 $$\Delta_D = \frac{|0.049894 - 0.049887|}{0.049894} \times 100$$
 
-$$\boxed{\Delta_D = 0.0140\%}$$
+$$\boxed{\Delta_D = 0.0140}\%$$
 
 **For maximum equivalent stress:**
 
 $$\Delta_\sigma = \frac{|30.599 - 30.339|}{30.599} \times 100$$
 
-$$\boxed{\Delta_\sigma = 0.850\%}$$
+$$\boxed{\Delta_\sigma = 0.850}\%$$
 
 ### 8.3 Medium-to-Fine Mesh Comparison
 
@@ -274,13 +274,13 @@ $$\boxed{\Delta_\sigma = 0.850\%}$$
 
 $$\Delta_D = \frac{|0.049893 - 0.049894|}{0.049893} \times 100$$
 
-$$\boxed{\Delta_D \approx 0.0020\%}$$
+$$\boxed{\Delta_D \approx 0.0020}\%$$
 
 **For maximum equivalent stress:**
 
-$$\Delta_\sigma = \frac{|30.662 - 30.599|}{30.662} \times 100$$
+$$\Delta_\sigma = \frac{|30.662 - 0.049894|}{30.662} \times 100$$
 
-$$\boxed{\Delta_\sigma = 0.2055\%}$$
+$$\boxed{\Delta_\sigma = 0.2055}\%$$
 
 The medium-to-fine comparison demonstrates that further refinement produced only a very small change in the two principal response quantities.
 
