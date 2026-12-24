@@ -144,33 +144,35 @@ The initial simulation produced the following results:
 
 The maximum total deformation was:
 
-[
+The maximum total deformation was:
+
+$$
 D_{\max}=4.9892\times10^{-5}\ \text{m}
-]
+$$
 
 Converting to millimetres:
 
-[
+$$
 \boxed{D_{\max}=0.049892\ \text{mm}}
-]
+$$
 
 The maximum equivalent stress was:
 
-[
+$$
 \sigma_{\mathrm{vM,max}}=3.0583\times10^{7}\ \text{Pa}
-]
+$$
 
 Converting to megapascals:
 
-[
+$$
 \boxed{\sigma_{\mathrm{vM,max}}=30.583\ \text{MPa}}
-]
+$$
 
 The directional deformation in the Y direction was:
 
-[
+$$
 \boxed{D_{Y,\min}=-0.047567\ \text{mm}}
-]
+$$
 
 The small positive maximum value was approximately zero.
 
@@ -252,61 +254,63 @@ The results show that the maximum deformation and stress values remained relativ
 
 The percentage difference was calculated using:
 
-[
-\Delta(%)=
+$$
+\Delta(\%)=
 \frac{|Q_{\mathrm{medium}}-Q_{\mathrm{coarse}}|}
 {Q_{\mathrm{medium}}}\times100
-]
+$$
 
-For maximum total deformation:
+**For maximum total deformation:**
 
-[
+$$
 \Delta_D=
 \frac{|0.049894-0.049887|}
 {0.049894}\times100
-]
+$$
 
-[
-\boxed{\Delta_D=0.0140%}
-]
+$$
+\boxed{\Delta_D=0.0140\%}
+$$
 
-For maximum equivalent stress:
+**For maximum equivalent stress:**
 
-[
+$$
 \Delta_\sigma=
 \frac{|30.599-30.339|}
 {30.599}\times100
-]
+$$
 
-[
-\boxed{\Delta_\sigma=0.850%}
-]
+$$
+\boxed{\Delta_\sigma=0.850\%}
+$$
 
 ### 8.3 Medium-to-fine comparison
 
 For maximum total deformation:
 
-[
+**For maximum total deformation:**
+
+$$
 \Delta_D=
 \frac{|0.049893-0.049894|}
 {0.049893}\times100
-]
+$$
 
-[
-\boxed{\Delta_D\approx0.0020%}
-]
+$$
+\boxed{\Delta_D\approx0.0020\%}
+$$
 
-For maximum equivalent stress:
+**For maximum equivalent stress:**
 
-[
+$$
 \Delta_\sigma=
 \frac{|30.662-30.599|}
 {30.662}\times100
-]
+$$
 
-[
-\boxed{\Delta_\sigma=0.2055%}
-]
+$$
+\boxed{\Delta_\sigma=0.2055\%}
+$$
 
 The medium-to-fine comparison demonstrates that further refinement produced only a very small change in the two principal response quantities.
 
