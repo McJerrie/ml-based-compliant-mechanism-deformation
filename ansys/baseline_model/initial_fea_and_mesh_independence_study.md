@@ -252,64 +252,92 @@ The results show that the maximum deformation and stress values remained relativ
 
 ### 8.2 Coarse-to-medium comparison
 
+
 The percentage difference was calculated using:
 
 $$
-\Delta(\%)=
+\Delta(\%) =
 \frac{|Q_{\mathrm{medium}}-Q_{\mathrm{coarse}}|}
-{Q_{\mathrm{medium}}}\times100
+{Q_{\mathrm{medium}}}\times 100
 $$
 
 **For maximum total deformation:**
 
 $$
-\Delta_D=
+\Delta_D =
 \frac{|0.049894-0.049887|}
-{0.049894}\times100
+{0.049894}\times 100
 $$
 
 $$
-\boxed{\Delta_D=0.0140\%}
+\boxed{\Delta_D = 0.0140\%}
 $$
 
 **For maximum equivalent stress:**
 
 $$
-\Delta_\sigma=
+\Delta_\sigma =
 \frac{|30.599-30.339|}
-{30.599}\times100
+{30.599}\times 100
 $$
 
 $$
-\boxed{\Delta_\sigma=0.850\%}
+\boxed{\Delta_\sigma = 0.850\%}
+$$
+
+### Medium-to-fine mesh comparison
+
+**For maximum total deformation:**
+
+$$
+\Delta_D =
+\frac{|0.049893-0.049894|}
+{0.049893}\times 100
+$$
+
+$$
+\boxed{\Delta_D \approx 0.0020\%}
+$$
+
+**For maximum equivalent stress:**
+
+$$
+\Delta_\sigma =
+\frac{|30.662-30.599|}
+{30.662}\times 100
+$$
+
+$$
+\boxed{\Delta_\sigma = 0.2055\%}
 $$
 
 ### 8.3 Medium-to-fine comparison
 
-For maximum total deformation:
+
+### Medium-to-Fine Mesh Comparison
 
 **For maximum total deformation:**
 
 $$
-\Delta_D=
+\Delta_D =
 \frac{|0.049893-0.049894|}
-{0.049893}\times100
+{0.049893}\times 100
 $$
 
 $$
-\boxed{\Delta_D\approx0.0020\%}
+\boxed{\Delta_D \approx 0.0020\%}
 $$
 
 **For maximum equivalent stress:**
 
 $$
-\Delta_\sigma=
+\Delta_\sigma =
 \frac{|30.662-30.599|}
-{30.662}\times100
+{30.662}\times 100
 $$
 
 $$
-\boxed{\Delta_\sigma=0.2055\%}
+\boxed{\Delta_\sigma = 0.2055\%}
 $$
 
 The medium-to-fine comparison demonstrates that further refinement produced only a very small change in the two principal response quantities.
